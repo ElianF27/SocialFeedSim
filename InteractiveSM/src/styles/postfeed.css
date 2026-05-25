@@ -1,0 +1,129 @@
+.feed-stream {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px; 
+    width: 100%;
+    max-width: 470px; 
+    margin: 0 auto;
+    padding: 0 12px 100px 12px;
+    box-sizing: border-box;
+}
+
+
+.post-card {
+    background: #ffffff;
+    border: 1px solid #dbdbdb;
+    border-radius: 12px;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+}
+
+.post-header .avatar {
+    font-size: 20px;
+    background: #f0f0f0;
+    padding: 6px;
+    border-radius: 50%;
+    line-height: 1;
+}
+
+.post-header .username {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.post-image-wrapper {
+    position: relative; 
+    width: 100%;
+    background: #fafafa;
+    cursor: pointer;
+}
+
+.heart-animation {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 100px;
+    animation: fadeHeart 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    pointer-events: none; 
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
+    z-index: 10;
+}
+
+@keyframes fadeHeart {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.3);
+    }
+    15% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.2);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.9);
+    }
+}
+
+.feed-image {
+    width: 100%;
+    height: auto;
+    max-height: 550px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.feed-actions {
+    display: flex;
+    padding: 12px 16px;
+    gap: 20px;
+    border-top: 1px solid #f5f5f5;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 4px 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 6px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.action-btn:hover {
+    background-color: #f5f5f5;
+    transform: scale(1.03);
+}
+
+.action-btn .btn-text {
+    font-size: 14px;
+    font-weight: 500;
+    color: #4a4a4a;
+}
+
+
+.post-info {
+    padding: 0 16px 16px 16px;
+    display: flex;
+    gap: 8px;
+}
+
+.tag-label {
+    font-size: 12px;
+    color: #0095f6;
+    font-weight: 500;
+}
