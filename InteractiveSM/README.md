@@ -24,8 +24,8 @@ cd YOUR_REPO_NAME
 - git lfs install
 - git lfs pull
 
-#Install dependencies
+# Install dependencies
 - npm install
 
-#Launch Development Server
+# Launch Development Server
 - npm start
