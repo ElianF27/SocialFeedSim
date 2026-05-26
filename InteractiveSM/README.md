@@ -21,11 +21,11 @@ git clone https://git.arts.ac.uk/23024406/IntSocialM.git
 cd YOUR_REPO_NAME
 
 # Initialize Git LFS and pull the media assets
-git lfs install
-git lfs pull
+- git lfs install
+- git lfs pull
 
 #Install dependencies
-npm install
+- npm install
 
 #Launch Development Server
-npm start
+- npm start
