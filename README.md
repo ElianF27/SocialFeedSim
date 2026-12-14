@@ -11,14 +11,20 @@ A React + Vite project designed to simulate social media feed algorithms and use
 ## Technologies
 - React
 - Vite
+- HTML5
 - JavaScript
-- CSS
+- CSS3
+- JSON
 
+## Prerequisites
+- *Node.js* (v18 or higher) and *npm*
+- *Git* with *Git LFS* installed
+  
 ## Installation
 
 # Clone the repository
-- git clone https://git.arts.ac.uk/23024406/IntSocialM.git
-- cd YOUR_REPO_NAME
+- git clone https://github.com/ElianF27/SocialFeedSim.git
+- cd IntSocialM
 
 # Initialize Git LFS and pull the media assets
 - git lfs install
@@ -28,4 +34,4 @@ A React + Vite project designed to simulate social media feed algorithms and use
 - npm install
 
 # Launch Development Server
-- npm start
+- npm run dev
